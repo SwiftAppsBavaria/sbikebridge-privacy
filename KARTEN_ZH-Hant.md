@@ -23,30 +23,30 @@ MBTiles 是一種開放的地圖格式：一個檔案就包含整張地圖。sBi
 
 | 內容 | 下載量 |
 |---|---|
-| Java 21（Eclipse Temurin） | 200 MB，解壓縮後 335 MB |
+| Java 25（Eclipse Temurin） | 135 MB，解壓縮後 295 MB |
 | Planetiler | 91 MB |
-| 海岸和湖泊的水域多邊形 | 935 MB |
-| 用於低縮放層級的 Natural Earth | 434 MB |
+| 海岸和湖泊的水域多邊形 | ≤ 860 MB |
+| 用於低縮放層級的 Natural Earth | 42 MB |
 | 地區本身，例如阿爾卑斯山區 | 2.35 GB（巴伐利亞 860 MB） |
 
-以阿爾卑斯山區為例，總計約 4 GB。除了地區本身，其餘內容只在第一次下載；之後每增加一個地區，只需要該地區本身的大小。此外還需要容納製作完成的地圖以及執行期間產生的暫存檔案。
+以阿爾卑斯山區為例，總計最多約 3.5 GB。除了地區本身，其餘內容只在第一次下載；之後每增加一個地區，只需要該地區本身的大小。此外還需要容納製作完成的地圖以及執行期間產生的暫存檔案。
 
 ### 在哪裡製作地圖
 
 Planetiler 可在 Mac、Linux 和 Windows 上執行。在 Mac 上，依照第 1 步和第 2 步操作即可——不需要管理者權限。在其他電腦上，請依照「在其他電腦上」中的說明安裝 Java，再把製作完成的 `.mbtiles` 檔案拷貝到 Mac 上。
 
-### 1. 下載 Java 21（macOS，不需要管理者權限）
+### 1. 下載 Java 25（macOS，不需要管理者權限）
 
 在「終端機」App 中操作。Java 只會放進你個人專屬資料夾中的 `planetiler` 資料夾；不安裝任何東西，不需要密碼，也不需要 Homebrew：
 
 ```
 mkdir ~/planetiler && cd ~/planetiler
-curl -L -o jdk.tar.gz "https://api.adoptium.net/v3/binary/latest/21/ga/mac/$(uname -m | sed -e s/arm64/aarch64/ -e s/x86_64/x64/)/jdk/hotspot/normal/eclipse"
+curl -L -o jdk.tar.gz "https://api.adoptium.net/v3/binary/latest/25/ga/mac/$(uname -m | sed -e s/arm64/aarch64/ -e s/x86_64/x64/)/jdk/hotspot/normal/eclipse"
 mkdir jdk && tar -xzf jdk.tar.gz -C jdk --strip-components 1
 jdk/Contents/Home/bin/java -version
 ```
 
-最後一行必須顯示版本 21。第二行會依據 Mac 搭載的是 Apple 晶片還是 Intel 處理器，自動選擇合適的版本。
+最後一行必須顯示版本 25。第二行會依據 Mac 搭載的是 Apple 晶片還是 Intel 處理器，自動選擇合適的版本。
 
 ### 2. 下載 Planetiler 和地區資料，然後製作地圖
 
@@ -64,10 +64,10 @@ jdk/Contents/Home/bin/java -Xmx8g -jar planetiler.jar --osm-path=region.osm.pbf 
 
 ### 在其他電腦上
 
-只要能執行 Java 21，就能執行 Planetiler。在那台電腦上安裝 Java，然後輸入第 2 步中的指令——以 `java` 取代 `jdk/Contents/Home/bin/java`：
+只要能執行 Java 25，就能執行 Planetiler。在那台電腦上安裝 Java，然後輸入第 2 步中的指令——以 `java` 取代 `jdk/Contents/Home/bin/java`：
 
-- **Linux**（Ubuntu/Debian）：`sudo apt install openjdk-21-jdk-headless` · Fedora：`sudo dnf install java-21-openjdk` · Arch：`sudo pacman -S jdk-openjdk`。請先執行 `mkdir ~/planetiler && cd ~/planetiler`。
-- **Windows**（以系統管理員身分執行 PowerShell）：`winget install EclipseAdoptium.Temurin.21.JDK`，然後開啟一個新視窗。以 `Invoke-WebRequest -OutFile` 取代 `curl -L -o`。
+- **Linux**（Ubuntu/Debian）：`sudo apt install openjdk-25-jdk-headless` · Fedora：`sudo dnf install java-25-openjdk` · Arch：`sudo pacman -S jdk-openjdk`。請先執行 `mkdir ~/planetiler && cd ~/planetiler`。
+- **Windows**（以系統管理員身分執行 PowerShell）：`winget install EclipseAdoptium.Temurin.25.JDK`，然後開啟一個新視窗。以 `Invoke-WebRequest -OutFile` 取代 `curl -L -o`。
 
 然後把製作完成的 `.mbtiles` 檔案拷貝到你的 Mac 上。
 

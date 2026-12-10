@@ -23,30 +23,30 @@ Se nenhum mapa pronto cobrir a sua zona, pode criar um a partir dos dados livres
 
 | O quê | Transferência |
 |---|---|
-| Java 21 (Eclipse Temurin) | 200 MB, 335 MB descompactado |
+| Java 25 (Eclipse Temurin) | 135 MB, 295 MB descompactado |
 | Planetiler | 91 MB |
-| Polígonos de água para costas e lagos | 935 MB |
-| Natural Earth para os níveis de zoom baixos | 434 MB |
+| Polígonos de água para costas e lagos | ≤ 860 MB |
+| Natural Earth para os níveis de zoom baixos | 42 MB |
 | a própria região, por exemplo os Alpes | 2,35 GB (Baviera 860 MB) |
 
-Para os Alpes, isto soma cerca de 4 GB. Tudo, exceto a região, é descarregado apenas na primeira vez; cada região adicional custa apenas o seu próprio tamanho. A isto juntam-se o mapa pronto e os ficheiros temporários durante a execução.
+Para os Alpes, isto soma no máximo cerca de 3,5 GB. Tudo, exceto a região, é descarregado apenas na primeira vez; cada região adicional custa apenas o seu próprio tamanho. A isto juntam-se o mapa pronto e os ficheiros temporários durante a execução.
 
 ### Onde criar o mapa
 
 O Planetiler funciona no Mac, no Linux e no Windows. No Mac, os passos 1 e 2 guiam-no pelo processo – sem direitos de administrador. Noutro computador, instale o Java como descrito em «Noutro computador» e copie depois o ficheiro `.mbtiles` pronto para o seu Mac.
 
-### 1. Descarregar o Java 21 (macOS, sem direitos de administrador)
+### 1. Descarregar o Java 25 (macOS, sem direitos de administrador)
 
 Na aplicação *Terminal*. O Java vai apenas para a pasta `planetiler` na sua pasta pessoal; nada é instalado, não é precisa palavra-passe, nem o Homebrew:
 
 ```
 mkdir ~/planetiler && cd ~/planetiler
-curl -L -o jdk.tar.gz "https://api.adoptium.net/v3/binary/latest/21/ga/mac/$(uname -m | sed -e s/arm64/aarch64/ -e s/x86_64/x64/)/jdk/hotspot/normal/eclipse"
+curl -L -o jdk.tar.gz "https://api.adoptium.net/v3/binary/latest/25/ga/mac/$(uname -m | sed -e s/arm64/aarch64/ -e s/x86_64/x64/)/jdk/hotspot/normal/eclipse"
 mkdir jdk && tar -xzf jdk.tar.gz -C jdk --strip-components 1
 jdk/Contents/Home/bin/java -version
 ```
 
-A última linha tem de mostrar a versão 21. A segunda linha escolhe automaticamente a versão certa para Macs com chip da Apple ou com processador Intel.
+A última linha tem de mostrar a versão 25. A segunda linha escolhe automaticamente a versão certa para Macs com chip da Apple ou com processador Intel.
 
 ### 2. Descarregar o Planetiler e a região e criar o mapa
 
@@ -64,10 +64,10 @@ No fim, `region.mbtiles` encontra-se na pasta `planetiler` da sua pasta pessoal.
 
 ### Noutro computador
 
-O Planetiler funciona em qualquer sítio onde o Java 21 funcione. Instale lá o Java e introduza depois os comandos do passo 2 – com `java` em vez de `jdk/Contents/Home/bin/java`:
+O Planetiler funciona em qualquer sítio onde o Java 25 funcione. Instale lá o Java e introduza depois os comandos do passo 2 – com `java` em vez de `jdk/Contents/Home/bin/java`:
 
-- **Linux** (Ubuntu/Debian): `sudo apt install openjdk-21-jdk-headless` · Fedora: `sudo dnf install java-21-openjdk` · Arch: `sudo pacman -S jdk-openjdk`. Antes, execute `mkdir ~/planetiler && cd ~/planetiler`.
-- **Windows** (PowerShell como administrador): `winget install EclipseAdoptium.Temurin.21.JDK` e depois abra uma janela nova. Use `Invoke-WebRequest -OutFile` em vez de `curl -L -o`.
+- **Linux** (Ubuntu/Debian): `sudo apt install openjdk-25-jdk-headless` · Fedora: `sudo dnf install java-25-openjdk` · Arch: `sudo pacman -S jdk-openjdk`. Antes, execute `mkdir ~/planetiler && cd ~/planetiler`.
+- **Windows** (PowerShell como administrador): `winget install EclipseAdoptium.Temurin.25.JDK` e depois abra uma janela nova. Use `Invoke-WebRequest -OutFile` em vez de `curl -L -o`.
 
 Depois, copie o ficheiro `.mbtiles` pronto para o seu Mac.
 

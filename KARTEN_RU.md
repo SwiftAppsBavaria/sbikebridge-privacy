@@ -23,30 +23,30 @@ MBTiles — открытый формат карт: один-единствен�
 
 | Что | Загрузка |
 |---|---|
-| Java 21 (Eclipse Temurin) | 200 МБ, в распакованном виде 335 МБ |
+| Java 25 (Eclipse Temurin) | 135 МБ, в распакованном виде 295 МБ |
 | Planetiler | 91 МБ |
-| Полигоны воды для побережий и озёр | 935 МБ |
-| Natural Earth для мелких уровней масштаба | 434 МБ |
+| Полигоны воды для побережий и озёр | ≤ 860 МБ |
+| Natural Earth для мелких уровней масштаба | 42 МБ |
 | сам регион, например Альпы | 2,35 ГБ (Бавария 860 МБ) |
 
-Для Альп в сумме это около 4 ГБ. Всё, кроме региона, загружается только в первый раз; каждый следующий регион стоит лишь собственного размера. К этому добавляются готовая карта и временные файлы во время работы.
+Для Альп в сумме это не более 3,5 ГБ. Всё, кроме региона, загружается только в первый раз; каждый следующий регион стоит лишь собственного размера. К этому добавляются готовая карта и временные файлы во время работы.
 
 ### Где создать карту
 
 Planetiler работает на Mac, в Linux и в Windows. На Mac шаги 1 и 2 проведут вас через весь процесс – без прав администратора. На другом компьютере установите Java, как описано в разделе «На другом компьютере», а затем скопируйте готовый файл `.mbtiles` на ваш Mac.
 
-### 1. Загрузить Java 21 (macOS, без прав администратора)
+### 1. Загрузить Java 25 (macOS, без прав администратора)
 
 В приложении *Терминал*. Java попадает только в папку `planetiler` в вашей папке пользователя; ничего не устанавливается, пароль не нужен, Homebrew тоже:
 
 ```
 mkdir ~/planetiler && cd ~/planetiler
-curl -L -o jdk.tar.gz "https://api.adoptium.net/v3/binary/latest/21/ga/mac/$(uname -m | sed -e s/arm64/aarch64/ -e s/x86_64/x64/)/jdk/hotspot/normal/eclipse"
+curl -L -o jdk.tar.gz "https://api.adoptium.net/v3/binary/latest/25/ga/mac/$(uname -m | sed -e s/arm64/aarch64/ -e s/x86_64/x64/)/jdk/hotspot/normal/eclipse"
 mkdir jdk && tar -xzf jdk.tar.gz -C jdk --strip-components 1
 jdk/Contents/Home/bin/java -version
 ```
 
-Последняя строка должна показать версию 21. Вторая строка сама выбирает нужную сборку для Mac с чипом Apple или с процессором Intel.
+Последняя строка должна показать версию 25. Вторая строка сама выбирает нужную сборку для Mac с чипом Apple или с процессором Intel.
 
 ### 2. Загрузить Planetiler и регион, затем создать карту
 
@@ -64,10 +64,10 @@ jdk/Contents/Home/bin/java -Xmx8g -jar planetiler.jar --osm-path=region.osm.pbf 
 
 ### На другом компьютере
 
-Planetiler работает везде, где работает Java 21. Установите там Java, затем введите команды из шага 2 – с `java` вместо `jdk/Contents/Home/bin/java`:
+Planetiler работает везде, где работает Java 25. Установите там Java, затем введите команды из шага 2 – с `java` вместо `jdk/Contents/Home/bin/java`:
 
-- **Linux** (Ubuntu/Debian): `sudo apt install openjdk-21-jdk-headless` · Fedora: `sudo dnf install java-21-openjdk` · Arch: `sudo pacman -S jdk-openjdk`. Сначала выполните `mkdir ~/planetiler && cd ~/planetiler`.
-- **Windows** (PowerShell от имени администратора): `winget install EclipseAdoptium.Temurin.21.JDK`, затем откройте новое окно. Вместо `curl -L -o` используйте `Invoke-WebRequest -OutFile`.
+- **Linux** (Ubuntu/Debian): `sudo apt install openjdk-25-jdk-headless` · Fedora: `sudo dnf install java-25-openjdk` · Arch: `sudo pacman -S jdk-openjdk`. Сначала выполните `mkdir ~/planetiler && cd ~/planetiler`.
+- **Windows** (PowerShell от имени администратора): `winget install EclipseAdoptium.Temurin.25.JDK`, затем откройте новое окно. Вместо `curl -L -o` используйте `Invoke-WebRequest -OutFile`.
 
 Затем скопируйте готовый файл `.mbtiles` на ваш Mac.
 

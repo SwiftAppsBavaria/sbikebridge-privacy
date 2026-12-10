@@ -23,30 +23,30 @@ MBTiles는 공개 지도 형식으로, 지도 전체가 파일 하나에 담겨 
 
 | 항목 | 다운로드 |
 |---|---|
-| Java 21(Eclipse Temurin) | 200 MB, 압축 해제 후 335 MB |
+| Java 25(Eclipse Temurin) | 135 MB, 압축 해제 후 295 MB |
 | Planetiler | 91 MB |
-| 해안과 호수의 수역 폴리곤 | 935 MB |
-| 낮은 확대 수준용 Natural Earth | 434 MB |
+| 해안과 호수의 수역 폴리곤 | ≤ 860 MB |
+| 낮은 확대 수준용 Natural Earth | 42 MB |
 | 지역 자체(예: 알프스) | 2.35 GB(바이에른 860 MB) |
 
-알프스의 경우 합계 약 4 GB입니다. 지역을 제외한 모든 항목은 처음 한 번만 다운로드되며, 이후 지역마다 그 지역의 크기만큼만 더 필요합니다. 여기에 완성된 지도와 실행 중의 임시 파일 공간이 더해집니다.
+알프스의 경우 합계 최대 약 3.5 GB입니다. 지역을 제외한 모든 항목은 처음 한 번만 다운로드되며, 이후 지역마다 그 지역의 크기만큼만 더 필요합니다. 여기에 완성된 지도와 실행 중의 임시 파일 공간이 더해집니다.
 
 ### 지도를 만들 곳
 
 Planetiler는 Mac, Linux, Windows에서 실행됩니다. Mac에서는 1단계와 2단계를 따라 관리자 권한 없이 진행할 수 있습니다. 다른 컴퓨터에서는 ‘다른 컴퓨터에서’에 설명된 대로 Java를 설치한 다음 완성된 `.mbtiles` 파일을 Mac으로 복사하십시오.
 
-### 1. Java 21 다운로드(macOS, 관리자 권한 불필요)
+### 1. Java 25 다운로드(macOS, 관리자 권한 불필요)
 
 ‘터미널’ 앱에서 진행합니다. Java는 홈 폴더 안의 `planetiler` 폴더에만 저장되며, 아무것도 설치되지 않고 암호도 Homebrew도 필요 없습니다.
 
 ```
 mkdir ~/planetiler && cd ~/planetiler
-curl -L -o jdk.tar.gz "https://api.adoptium.net/v3/binary/latest/21/ga/mac/$(uname -m | sed -e s/arm64/aarch64/ -e s/x86_64/x64/)/jdk/hotspot/normal/eclipse"
+curl -L -o jdk.tar.gz "https://api.adoptium.net/v3/binary/latest/25/ga/mac/$(uname -m | sed -e s/arm64/aarch64/ -e s/x86_64/x64/)/jdk/hotspot/normal/eclipse"
 mkdir jdk && tar -xzf jdk.tar.gz -C jdk --strip-components 1
 jdk/Contents/Home/bin/java -version
 ```
 
-마지막 줄에 버전 21이 표시되어야 합니다. 두 번째 줄은 Apple 실리콘 Mac인지 Intel 프로세서 Mac인지에 맞는 빌드를 자동으로 선택합니다.
+마지막 줄에 버전 25이 표시되어야 합니다. 두 번째 줄은 Apple 실리콘 Mac인지 Intel 프로세서 Mac인지에 맞는 빌드를 자동으로 선택합니다.
 
 ### 2. Planetiler와 지역을 다운로드한 다음 지도 만들기
 
@@ -64,10 +64,10 @@ jdk/Contents/Home/bin/java -Xmx8g -jar planetiler.jar --osm-path=region.osm.pbf 
 
 ### 다른 컴퓨터에서
 
-Planetiler는 Java 21이 실행되는 곳이면 어디서나 실행됩니다. 그 컴퓨터에 Java를 설치한 다음 2단계의 명령을 입력하십시오. 단, `jdk/Contents/Home/bin/java` 대신 `java`를 사용합니다.
+Planetiler는 Java 25이 실행되는 곳이면 어디서나 실행됩니다. 그 컴퓨터에 Java를 설치한 다음 2단계의 명령을 입력하십시오. 단, `jdk/Contents/Home/bin/java` 대신 `java`를 사용합니다.
 
-- **Linux**(Ubuntu/Debian): `sudo apt install openjdk-21-jdk-headless` · Fedora: `sudo dnf install java-21-openjdk` · Arch: `sudo pacman -S jdk-openjdk`. 먼저 `mkdir ~/planetiler && cd ~/planetiler`를 실행하십시오.
-- **Windows**(관리자 권한으로 PowerShell 실행): `winget install EclipseAdoptium.Temurin.21.JDK`를 실행한 다음 새 창을 여십시오. `curl -L -o` 대신 `Invoke-WebRequest -OutFile`을 사용합니다.
+- **Linux**(Ubuntu/Debian): `sudo apt install openjdk-25-jdk-headless` · Fedora: `sudo dnf install java-25-openjdk` · Arch: `sudo pacman -S jdk-openjdk`. 먼저 `mkdir ~/planetiler && cd ~/planetiler`를 실행하십시오.
+- **Windows**(관리자 권한으로 PowerShell 실행): `winget install EclipseAdoptium.Temurin.25.JDK`를 실행한 다음 새 창을 여십시오. `curl -L -o` 대신 `Invoke-WebRequest -OutFile`을 사용합니다.
 
 그런 다음 완성된 `.mbtiles` 파일을 Mac으로 복사하십시오.
 
