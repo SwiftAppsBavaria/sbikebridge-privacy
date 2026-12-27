@@ -48,4 +48,4 @@ sBikeBridge работает на вашем Mac. Здесь нет учётны
 
 ## Контакт
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

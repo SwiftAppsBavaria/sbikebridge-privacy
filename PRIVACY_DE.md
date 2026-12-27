@@ -89,4 +89,4 @@ Die App teilt deine Touren mit niemandem; nur wenn du selbst exportierst, entste
 
 ## Kontakt
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

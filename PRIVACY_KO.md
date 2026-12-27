@@ -48,4 +48,4 @@ Apple 지도와 장소 검색에는 Apple의 개인정보 처리방침이 적용
 
 ## 연락처
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

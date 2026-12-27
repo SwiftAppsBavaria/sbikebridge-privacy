@@ -48,4 +48,4 @@ Apple マップと場所検索には、Appleのプライバシーポリシーが
 
 ## 連絡先
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

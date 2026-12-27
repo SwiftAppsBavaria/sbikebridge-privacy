@@ -36,6 +36,6 @@ macOSではアプリごとに言語を設定できます。「システム設定
 
 ## 連絡先
 
-SwiftAppsBavaria — SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria — support@swiftappsbavaria.com
 
 読み込みやデバイスで不具合が起きた場合は、デバイスの機種名をお書き添えください。可能であれば、該当するファイルも添付していただけると、原因の特定がぐんと早くなります。

@@ -48,4 +48,4 @@ Er is geen reclame, er zijn geen analysediensten, geen crashrapporten aan derden
 
 ## Contact
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

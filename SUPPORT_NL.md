@@ -36,6 +36,6 @@ In macOS kun je per app een taal kiezen: ‘Systeeminstellingen’ → ‘Algeme
 
 ## Contact
 
-SwiftAppsBavaria — SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria — support@swiftappsbavaria.com
 
 Gaat er iets mis bij het importeren of met een apparaat, vermeld dan het model van het apparaat en voeg zo mogelijk het betreffende bestand toe. Zo is de oorzaak veel makkelijker te vinden.

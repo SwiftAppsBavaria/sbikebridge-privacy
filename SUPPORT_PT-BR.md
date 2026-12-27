@@ -36,6 +36,6 @@ O macOS permite escolher o idioma de cada app: Ajustes do Sistema → Geral → 
 
 ## Contato
 
-SwiftAppsBavaria — SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria — support@swiftappsbavaria.com
 
 Se algo der errado em uma importação ou com um aparelho, informe o modelo do aparelho e, se possível, anexe o arquivo em questão. Isso facilita muito encontrar a causa.

@@ -36,6 +36,6 @@ macOS 可以为每个应用单独设定语言：“系统设置”→“通用�
 
 ## 联系方式
 
-SwiftAppsBavaria — SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria — support@swiftappsbavaria.com
 
 如果导入或设备出现问题，请写明设备型号，并尽可能附上相关文件。这会让查找原因容易得多。

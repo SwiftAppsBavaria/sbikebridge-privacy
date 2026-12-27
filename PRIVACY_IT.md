@@ -48,4 +48,4 @@ Non ci sono pubblicità, servizi di analisi, rapporti sugli arresti anomali invi
 
 ## Contatti
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

@@ -36,6 +36,6 @@ macOS erlaubt die Sprachwahl pro App: Systemeinstellungen → Allgemein → Spra
 
 ## Kontakt
 
-SwiftAppsBavaria — SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria — support@swiftappsbavaria.com
 
 Bei einem Fehler beim Import oder mit einem Gerät nenne bitte das Gerätemodell und lege, wenn möglich, die betroffene Datei bei. Das erleichtert die Ursachensuche erheblich.

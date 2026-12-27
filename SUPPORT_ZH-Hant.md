@@ -36,6 +36,6 @@ macOS 可以為每個 App 單獨設定語言：「系統設定」→「一般」
 
 ## 聯絡方式
 
-SwiftAppsBavaria — SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria — support@swiftappsbavaria.com
 
 如果匯入或裝置出現問題，請寫明裝置型號，並盡可能附上相關檔案。這會讓查找原因容易得多。

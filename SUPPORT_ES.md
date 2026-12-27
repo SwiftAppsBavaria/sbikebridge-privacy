@@ -36,6 +36,6 @@ macOS permite fijar el idioma por app: Ajustes del Sistema → General → Idiom
 
 ## Contacto
 
-SwiftAppsBavaria — SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria — support@swiftappsbavaria.com
 
 Si algo falla al importar o con un dispositivo, indica el modelo del dispositivo y adjunta, si es posible, el archivo en cuestión. Así resulta mucho más fácil encontrar la causa.

@@ -36,6 +36,6 @@ macOS lets you choose a language per app: System Settings → General → Langua
 
 ## Contact
 
-SwiftAppsBavaria — SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria — support@swiftappsbavaria.com
 
 If something goes wrong with an import or a device, please name the device model and, if possible, attach the file in question. That makes finding the cause much easier.

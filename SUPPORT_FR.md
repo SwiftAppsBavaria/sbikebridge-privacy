@@ -36,6 +36,6 @@ macOS permet de choisir la langue application par application : Réglages Sys
 
 ## Contact
 
-SwiftAppsBavaria — SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria — support@swiftappsbavaria.com
 
 En cas de problème lors d’une importation ou avec un appareil, indiquez le modèle de l’appareil et joignez si possible le fichier concerné. Cela facilite grandement la recherche de la cause.

@@ -36,6 +36,6 @@ macOS에서는 앱마다 언어를 지정할 수 있습니다. 시스템 설정 
 
 ## 문의
 
-SwiftAppsBavaria — SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria — support@swiftappsbavaria.com
 
 가져오기나 기기에 문제가 생기면 기기 모델명을 적어 주시고, 가능하면 해당 파일을 첨부해 주십시오. 원인을 찾기가 훨씬 쉬워집니다.

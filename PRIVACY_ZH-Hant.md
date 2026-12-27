@@ -48,4 +48,4 @@ Apple 地圖和地點搜尋適用 Apple 的隱私權政策；據 Apple 表示，
 
 ## 聯絡方式
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

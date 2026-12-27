@@ -48,4 +48,4 @@ No hay publicidad, ni servicios de análisis, ni informes de fallos a terceros, 
 
 ## Contacto
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

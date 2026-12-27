@@ -48,4 +48,4 @@ Il n’y a ni publicité, ni service d’analyse, ni rapport de plantage envoyé
 
 ## Contact
 
-Andreas Heiligtag · SwiftAppsBavaria@gmx.net
+Andreas Heiligtag · support@swiftappsbavaria.com

@@ -36,6 +36,6 @@ macOS permette di impostare la lingua per singola app: Impostazioni di Sistema �
 
 ## Contatti
 
-SwiftAppsBavaria — SwiftAppsBavaria@gmx.net
+SwiftAppsBavaria — support@swiftappsbavaria.com
 
 Se qualcosa non va con un’importazione o con un dispositivo, indica il modello del dispositivo e, se possibile, allega il file in questione. Rende molto più semplice trovare la causa.
